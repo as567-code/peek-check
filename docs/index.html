@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peek check: is this backtest using tomorrow's prices?</title>
+<meta name="description" content="Rewrite the future. If today's trade changes, the strategy was peeking. Edit a strategy and test it in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 10l5-3 2 1' fill='none' stroke='%23111827' stroke-width='2'/%3E%3Cpath d='M8 8l7-6M8 8h7M8 8l7 6' stroke='%23d6336c' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="title">These prices are random. So why is this strategy making money?</h1>
+    <p class="lede" id="lede">Because it looks at tomorrow's prices. To catch that, rewrite the future many times. If today's position changes, the strategy was peeking.</p>
+  </header>
+
+  <div class="board">
+    <section class="editor" aria-label="Strategy">
+      <label for="pick">Strategy</label>
+      <select id="pick"></select>
+      <p id="note" class="note"></p>
+      <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Strategy code, editable"></textarea>
+      <div class="row"><button id="run" type="button">Check it</button><button id="prices" type="button" class="quiet">New random prices</button></div>
+      <details><summary>What the code can use</summary>
+        <p><code>open high low close volume</code> are arrays, <code>n</code> is their length. Helpers: <code>shift(x, k)</code>, <code>mean(x, n)</code>, <code>highest(x, n)</code>, <code>lowest(x, n)</code>, <code>average(x)</code>, <code>hold(n, i =&gt; true)</code>. Return the position held <em>during</em> each bar. Your code runs only in this tab.</p></details>
+    </section>
+    <section class="result" aria-label="Result">
+      <p id="verdict" class="verdict" aria-live="polite">Checking</p>
+      <p id="detail" class="note"></p>
+      <canvas id="chart" role="img" aria-label="One price history with several rewritten futures"></canvas>
+      <p id="caption" class="note"></p>
+      <canvas id="equity" role="img" aria-label="Growth of 100 dollars on random prices"></canvas>
+      <p class="note">What $100 would become on these random prices, with no trading costs.</p>
+    </section>
+  </div>
+
+  <section>
+    <h2>One default setting, 200 random markets</h2>
+    <p>The Detrended Price Oscillator is a common indicator. In one popular Python library its default setting centers the result, which means each day's value uses prices from 11 days later. The library's documentation says so. But if you, or an AI writing code for you, use the default, an ordinary "buy the dip" rule looks brilliant on noise:</p>
+    <div class="scroll"><table><thead><tr><th scope="col">Same rule, no costs</th><th scope="col">Typical yearly return on random prices</th><th scope="col">Markets where it made money</th></tr></thead><tbody id="profit"></tbody></table></div>
+  </section>
+
+  <section>
+    <h2>Checking real indicator libraries</h2>
+    <p>I ran the Python version on every indicator that works with default settings in two public libraries.</p>
+    <div class="scroll"><table><thead><tr><th scope="col">Library</th><th scope="col">Indicators checked</th><th scope="col">Use future prices by default</th></tr></thead><tbody id="libs"></tbody></table></div>
+    <p class="note">All three are described as using later prices in that library's own documentation, and two of them have a setting that turns it off. This is a reminder to read the notes, not a bug report.</p>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>How it works</h2>
+      <p>The position during a bar has to be decided before that bar starts. So one rule covers every kind of peeking: <strong>change a bar and everything after it, and the position during that bar must stay the same.</strong></p>
+      <p>When it does change, the check moves the edit further and further into the future to measure how far ahead the strategy sees, then edits one column at a time to find which input is responsible.</p>
+    </div>
+    <div>
+      <h2>What it can't do</h2>
+      <ul>
+        <li>It tests a sample of bars, so a leak that almost never triggers can be missed. "No peeking found" isn't proof.</li>
+        <li>It can't see a data problem, such as a stock list that leaves out companies that failed.</li>
+        <li>It says nothing about whether an honest strategy is any good.</li>
+        <li>The idea isn't new. The trading bot <a href="https://www.freqtrade.io/en/stable/lookahead-analysis/">freqtrade</a> has a similar check for its own strategies. This one works on any function and measures how far ahead it looks, and through which input.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>Not investment advice. Independent project by <a href="https://github.com/as567-code">Aditya Swaroop</a>, built with Claude Code; not affiliated with any company or library. <a href="https://github.com/as567-code/peek-check">Code, tests and Python version</a></footer>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
