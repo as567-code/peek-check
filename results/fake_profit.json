@@ -1,0 +1,28 @@
+{
+ "markets": 200,
+ "years": 3,
+ "dailyMove": 0.01,
+ "costs": 0,
+ "rules": {
+  "dip, default setting": {
+   "medianYearlyReturn": 0.506,
+   "shareProfitable": 1.0,
+   "verdict": "PEEKING: uses close from at least 10 bars in the future. Example: at bar 80 the position goes from 1 to 0 when only later data changes. Found at 31 of 40 tested bars."
+  },
+  "dip, centered=False": {
+   "medianYearlyReturn": 0.0106,
+   "shareProfitable": 0.55,
+   "verdict": "No peeking found at 36 tested bars."
+  },
+  "opposite, default setting": {
+   "medianYearlyReturn": -0.3314,
+   "shareProfitable": 0.0,
+   "verdict": "PEEKING: uses close from at least 10 bars in the future. Example: at bar 80 the position goes from 0 to 1 when only later data changes. Found at 31 of 39 tested bars."
+  },
+  "opposite, centered=False": {
+   "medianYearlyReturn": 0.0019,
+   "shareProfitable": 0.525,
+   "verdict": "No peeking found at 36 tested bars."
+  }
+ }
+}

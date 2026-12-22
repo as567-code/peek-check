@@ -1,0 +1,4628 @@
+[
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aberration",
+  "output": "ABER_ZG_5_15",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aberration",
+  "output": "ABER_SG_5_15",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aberration",
+  "output": "ABER_XG_5_15",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aberration",
+  "output": "ABER_ATR_5_15",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "accbands",
+  "output": "ACCBL_20",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "accbands",
+  "output": "ACCBM_20",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "accbands",
+  "output": "ACCBU_20",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "acos",
+  "output": "ACOS",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ad",
+  "output": "ADo",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "add",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "TypeError: add() missing 2 required positional arguments: 'series_a' and 'series_b'"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "adosc",
+  "output": "ADOSC_3_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "adx",
+  "output": "ADX_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "adx",
+  "output": "DMP_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "adx",
+  "output": "DMN_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "adxr",
+  "output": "ADXR_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "adxr",
+  "output": "DMP_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "adxr",
+  "output": "DMN_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "alma",
+  "output": "ALMA_10_6.0_0.85",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "amat",
+  "output": "AMATe_LR_8_21_2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "amat",
+  "output": "AMATe_SR_8_21_2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ao",
+  "output": "AO_5_34",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aobv",
+  "output": "OBV",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aobv",
+  "output": "OBV_min_2",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aobv",
+  "output": "OBV_max_2",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aobv",
+  "output": "OBVe_4",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aobv",
+  "output": "OBVe_12",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aobv",
+  "output": "AOBV_LR_2",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aobv",
+  "output": "AOBV_SR_2",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "apo",
+  "output": "APO_12_26",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aroon",
+  "output": "AROOND_14",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aroon",
+  "output": "AROONU_14",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "aroon",
+  "output": "AROONOSC_14",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "asin",
+  "output": "ASIN",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "atan",
+  "output": "ATAN",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "atr",
+  "output": "ATRr_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "avgprice",
+  "output": "AVGPRICE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "avolume",
+  "output": "AVOLUME_20",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "bbands",
+  "output": "BBL_5_2.0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "bbands",
+  "output": "BBM_5_2.0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "bbands",
+  "output": "BBU_5_2.0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "bbands",
+  "output": "BBB_5_2.0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "bbands",
+  "output": "BBP_5_2.0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "beta",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "ValueError: beta() requires a 'benchmark' Series; it has no default"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "bias",
+  "output": "BIAS_SMA_26",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "bop",
+  "output": "BOP",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "brar",
+  "output": "AR_26",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "brar",
+  "output": "BR_26",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cci",
+  "output": "CCI_14_0.015",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_doji",
+  "output": "CDL_DOJI_10_0.1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_inside",
+  "output": "CDL_INSIDE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_2CROWS",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_3BLACKCROWS",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_3INSIDE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_3LINESTRIKE",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_3OUTSIDE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_3STARSINSOUTH",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_3WHITESOLDIERS",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_ABANDONEDBABY",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_ADVANCEBLOCK",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_BELTHOLD",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_BREAKAWAY",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_CLOSINGMARUBOZU",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_CONCEALBABYSWALL",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_COUNTERATTACK",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_DARKCLOUDCOVER",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_DOJI_10_0.1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_DOJISTAR",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_DRAGONFLYDOJI",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_ENGULFING",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_EVENINGDOJISTAR",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_EVENINGSTAR",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_GAPSIDESIDEWHITE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_GRAVESTONEDOJI",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_HAMMER",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_HANGINGMAN",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_HARAMI",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_HARAMICROSS",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_HIGHWAVE",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_HIKKAKE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_HIKKAKEMOD",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_HOMINGPIGEON",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_IDENTICAL3CROWS",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_INNECK",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_INSIDE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_INVERTEDHAMMER",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_KICKING",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_KICKINGBYLENGTH",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_LADDERBOTTOM",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_LONGLEGGEDDOJI",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_LONGLINE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_MARUBOZU",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_MATCHINGLOW",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_MATHOLD",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_MORNINGDOJISTAR",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_MORNINGSTAR",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_ONNECK",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_PIERCING",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_RICKSHAWMAN",
+  "tested": 10,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_RISEFALL3METHODS",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_SEPARATINGLINES",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_SHOOTINGSTAR",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_SHORTLINE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_SPINNINGTOP",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_STALLEDPATTERN",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_STICKSANDWICH",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_TAKURI",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_TASUKIGAP",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_THRUSTING",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_TRISTAR",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_UNIQUE3RIVER",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_UPSIDEGAP2CROWS",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_pattern",
+  "output": "CDL_XSIDEGAP3METHODS",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_z",
+  "output": "open_Z_30_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_z",
+  "output": "high_Z_30_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_z",
+  "output": "low_Z_30_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cdl_z",
+  "output": "close_Z_30_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ce",
+  "output": "CE_L_22_3.0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ce",
+  "output": "CE_S_22_3.0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ceil",
+  "output": "CEIL",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cfo",
+  "output": "CFO_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cg",
+  "output": "CG_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "chop",
+  "output": "CHOP_14_1_100",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cksp",
+  "output": "CKSPl_10_1_9",
+  "tested": 10,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cksp",
+  "output": "CKSPs_10_1_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cmf",
+  "output": "CMF_20",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cmo",
+  "output": "CMO_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "coppock",
+  "output": "COPC_11_14_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "correl",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "ValueError: correl() requires a 'benchmark' Series; it has no default"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cos",
+  "output": "COS",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cosh",
+  "output": "COSH",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "output": "CPR_TC",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "output": "CPR_PIVOT",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "output": "CPR_BC",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "output": "CPR_R1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "output": "CPR_R2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "output": "CPR_S1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "output": "CPR_S2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "output": "CPR_WIDTH",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "output": "CPR_WIDTH_PCT",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "output": "CPR_WIDTH_CLASS",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cpr",
+  "output": "CPR_POSITION",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cti",
+  "output": "CTI_12",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "cvi",
+  "output": "CVI_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "decay",
+  "output": "LDECAY_5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "decreasing",
+  "output": "DEC_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "dema",
+  "output": "DEMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "div",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "TypeError: div() missing 2 required positional arguments: 'series_a' and 'series_b'"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "dm",
+  "output": "PLUS_DM_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "dm",
+  "output": "MINUS_DM_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "donchian",
+  "output": "DCL_20_20",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "donchian",
+  "output": "DCM_20_20",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "donchian",
+  "output": "DCU_20_20",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "dpo",
+  "output": "DPO_20",
+  "tested": 12,
+  "found": 11,
+  "ahead": 10,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "drawdown",
+  "output": "DD",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "drawdown",
+  "output": "DD_PCT",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "drawdown",
+  "output": "DD_LOG",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "dsp",
+  "output": "DSP_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "dx",
+  "output": "DX_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ebsw",
+  "output": "EBSW_40_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "edecay",
+  "output": "EDECAY_5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "efi",
+  "output": "EFI_13",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ema",
+  "output": "EMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "emv",
+  "output": "EMV",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "entropy",
+  "output": "ENTP_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "eom",
+  "output": "EOM_14_100000000",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "er",
+  "output": "ER_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "eri",
+  "output": "BULLP_13",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "eri",
+  "output": "BEARP_13",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "exp",
+  "output": "EXP",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "fisher",
+  "output": "FISHERT_9_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "fisher",
+  "output": "FISHERTs_9_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "floor",
+  "output": "FLOOR",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "fosc",
+  "output": "FOSC_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "fwma",
+  "output": "FWMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ha",
+  "output": "HA_open",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ha",
+  "output": "HA_high",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ha",
+  "output": "HA_low",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ha",
+  "output": "HA_close",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hilo",
+  "output": "HILO_13_21",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hilo",
+  "output": "HILOl_13_21",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hilo",
+  "output": "HILOs_13_21",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hl2",
+  "output": "HL2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hlc3",
+  "output": "HLC3",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hma",
+  "output": "HMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_dcperiod",
+  "output": "HT_DCPERIOD",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_dcphase",
+  "output": "HT_DCPHASE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_phasor",
+  "output": "HT_PHASOR_INPHASE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_phasor",
+  "output": "HT_PHASOR_QUAD",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_sine",
+  "output": "HT_SINE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_sine",
+  "output": "HT_LEADSINE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_trendline",
+  "output": "HT_TRENDLINE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ht_trendmode",
+  "output": "HT_TRENDMODE",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hvol",
+  "output": "HVOL_20",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hwc",
+  "output": "HWM",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hwc",
+  "output": "HWU",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hwc",
+  "output": "HWL",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "hwma",
+  "output": "HWMA_0.2_0.1_0.1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ichimoku",
+  "output": "ISA_9",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ichimoku",
+  "output": "ISB_26",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ichimoku",
+  "output": "ITS_9",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ichimoku",
+  "output": "IKS_26",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ichimoku",
+  "output": "ICS_26",
+  "tested": 10,
+  "found": 8,
+  "ahead": 25,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "increasing",
+  "output": "INC_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "inertia",
+  "output": "INERTIA_20_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "jma",
+  "output": "JMA_7_0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kama",
+  "output": "KAMA_10_2_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kc",
+  "output": "KCLe_20_2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kc",
+  "output": "KCBe_20_2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kc",
+  "output": "KCUe_20_2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kdj",
+  "output": "K_9_3",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kdj",
+  "output": "D_9_3",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kdj",
+  "output": "J_9_3",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kst",
+  "output": "KST_10_15_20_30_10_10_10_15",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kst",
+  "output": "KSTs_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kurtosis",
+  "output": "KURT_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kvo",
+  "output": "KVO_34_55_13",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "kvo",
+  "output": "KVOs_34_55_13",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "linreg",
+  "output": "LR_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "linregangle",
+  "output": "LRa_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "linregintercept",
+  "output": "LRb_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "linregslope",
+  "output": "LRm_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ln",
+  "output": "LN",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "log10",
+  "output": "LOG10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "log_return",
+  "output": "LOGRET_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "long_run",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "TypeError: long_run() missing 2 required positional arguments: 'fast' and 'slow'"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "lrsi",
+  "output": "LRSI_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ma",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "AttributeError: 'list' object has no attribute 'columns'"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macd",
+  "output": "MACD_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macd",
+  "output": "MACDh_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macd",
+  "output": "MACDs_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macdext",
+  "output": "MACDEXT_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macdext",
+  "output": "MACDEXTs_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macdext",
+  "output": "MACDEXTh_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macdfix",
+  "output": "MACDFIX_9_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macdfix",
+  "output": "MACDFIXh_9_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "macdfix",
+  "output": "MACDFIXs_9_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mad",
+  "output": "MAD_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mama",
+  "output": "MAMA_0.5_0.05",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mama",
+  "output": "FAMA_0.5_0.05",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "marketfi",
+  "output": "MARKETFI",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "massi",
+  "output": "MASSI_9_25",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mavp",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "TypeError: mavp() missing 1 required positional argument: 'periods'"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "maxindex",
+  "output": "MAXINDEX_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mcgd",
+  "output": "MCGD_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "md",
+  "output": "MD_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "median",
+  "output": "MEDIAN_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "medprice",
+  "output": "MEDPRICE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mfi",
+  "output": "MFI_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "midpoint",
+  "output": "MIDPOINT_2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "midprice",
+  "output": "MIDPRICE_2",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "minindex",
+  "output": "MININDEX_30",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "minmax",
+  "output": "MIN_30",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "minmax",
+  "output": "MAX_30",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "minmaxindex",
+  "output": "MINIDX_30",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "minmaxindex",
+  "output": "MAXIDX_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "minus_dm",
+  "output": "MINUS_DM_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mmar",
+  "output": "MMAR_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mmar",
+  "output": "MMAR_15",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mmar",
+  "output": "MMAR_20",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mmar",
+  "output": "MMAR_25",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mmar",
+  "output": "MMAR_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mmar",
+  "output": "MMAR_35",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mom",
+  "output": "MOM_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "msw",
+  "output": "MSW_SINE_5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "msw",
+  "output": "MSW_LEAD_5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "mult",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "TypeError: mult() missing 2 required positional arguments: 'series_a' and 'series_b'"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "natr",
+  "output": "NATR_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "npabs",
+  "output": "ABS",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "npround",
+  "output": "ROUND",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "nvi",
+  "output": "NVI_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "obv",
+  "output": "OBV",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ohlc4",
+  "output": "OHLC4",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pdist",
+  "output": "PDIST",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "percent_return",
+  "output": "PCTRET_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pgo",
+  "output": "PGO_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "plus_dm",
+  "output": "PLUS_DM_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pmax",
+  "output": "PMAX_E_10_3.0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "po",
+  "output": "PO_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ppo",
+  "output": "PPO_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ppo",
+  "output": "PPOh_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ppo",
+  "output": "PPOs_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "psar",
+  "output": "PSARl_0.02_0.2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "psar",
+  "output": "PSARs_0.02_0.2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "psar",
+  "output": "PSARaf_0.02_0.2",
+  "tested": 10,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "psar",
+  "output": "PSARr_0.02_0.2",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "psl",
+  "output": "PSL_12",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvi",
+  "output": "PVI_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvo",
+  "output": "PVO_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvo",
+  "output": "PVOh_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvo",
+  "output": "PVOs_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvol",
+  "output": "PVOL",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvr",
+  "output": "PVR",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pvt",
+  "output": "PVT",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "pwma",
+  "output": "PWMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "qqe",
+  "output": "QQE_14_5_4.236",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "qqe",
+  "output": "QQE_14_5_4.236_RSIMA",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "qqe",
+  "output": "QQEl_14_5_4.236",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "qqe",
+  "output": "QQEs_14_5_4.236",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "qqe",
+  "output": "QQEb_l_14_5_4.236",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "qqe",
+  "output": "QQEb_s_14_5_4.236",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "qqe",
+  "output": "QQEd_14_5_4.236",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "qstick",
+  "output": "QS_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "quantile",
+  "output": "QTL_30_0.5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rainbow",
+  "output": "RAINBOW_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rainbow",
+  "output": "RAINBOW_2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rainbow",
+  "output": "RAINBOW_3",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rainbow",
+  "output": "RAINBOW_4",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rainbow",
+  "output": "RAINBOW_5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rainbow",
+  "output": "RAINBOW_6",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rainbow",
+  "output": "RAINBOW_7",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rainbow",
+  "output": "RAINBOW_8",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rainbow",
+  "output": "RAINBOW_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rainbow",
+  "output": "RAINBOW_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rma",
+  "output": "RMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "roc",
+  "output": "ROC_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rocp",
+  "output": "ROCP_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rocr",
+  "output": "ROCR_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rocr100",
+  "output": "ROCR100_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rolling_max",
+  "output": "MAX_30",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rolling_min",
+  "output": "MIN_30",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rolling_sum",
+  "output": "SUM_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rsi",
+  "output": "RSI_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rsx",
+  "output": "RSX_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rvgi",
+  "output": "RVGIh_14_4",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rvgi",
+  "output": "RVGI_14_4",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rvgi",
+  "output": "RVGIs_14_4",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "rvi",
+  "output": "RVI_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sarext",
+  "output": "SAREXT",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "short_run",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "TypeError: short_run() missing 2 required positional arguments: 'fast' and 'slow'"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sin",
+  "output": "SIN",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sinh",
+  "output": "SINH",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sinwma",
+  "output": "SINWMA_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "skew",
+  "output": "SKEW_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "slope",
+  "output": "SLOPE_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sma",
+  "output": "SMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "smc_sweep",
+  "output": "SMC_SWEEP_15_1.5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "smi",
+  "output": "SMI_5_20_5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "smi",
+  "output": "SMIs_5_20_5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "smi",
+  "output": "SMIo_5_20_5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sqrt",
+  "output": "SQRT",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze",
+  "output": "SQZ_20_2.0_20_1.5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze",
+  "output": "SQZ_ON",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze",
+  "output": "SQZ_OFF",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze",
+  "output": "SQZ_NO",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze_pro",
+  "output": "SQZPRO_20_2.0_20_2_1.5_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze_pro",
+  "output": "SQZPRO_ON_WIDE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze_pro",
+  "output": "SQZPRO_ON_NORMAL",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze_pro",
+  "output": "SQZPRO_ON_NARROW",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze_pro",
+  "output": "SQZPRO_OFF",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "squeeze_pro",
+  "output": "SQZPRO_NO",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ssf",
+  "output": "SSF_10_2",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stc",
+  "output": "STC_10_12_26_0.5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stc",
+  "output": "STCmacd_10_12_26_0.5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stc",
+  "output": "STCstoch_10_12_26_0.5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stderr",
+  "output": "STDERR_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stdev",
+  "output": "STDEV_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stoch",
+  "output": "STOCHk_14_3_3",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stoch",
+  "output": "STOCHd_14_3_3",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stochf",
+  "output": "STOCHFk_5_3",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stochf",
+  "output": "STOCHFd_5_3",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stochrsi",
+  "output": "STOCHRSIk_14_14_3_3",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "stochrsi",
+  "output": "STOCHRSId_14_14_3_3",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "sub",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "TypeError: sub() missing 2 required positional arguments: 'series_a' and 'series_b'"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "supertrend",
+  "output": "SUPERT_7_3.0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "supertrend",
+  "output": "SUPERTd_7_3.0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "supertrend",
+  "output": "SUPERTl_7_3.0",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "supertrend",
+  "output": "SUPERTs_7_3.0",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "swma",
+  "output": "SWMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "t3",
+  "output": "T3_10_0.7",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tan",
+  "output": "TAN",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tanh",
+  "output": "TANH",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "td_seq",
+  "output": "TD_SEQ_UPa",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "td_seq",
+  "output": "TD_SEQ_DNa",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tema",
+  "output": "TEMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "thermo",
+  "output": "THERMO_20_2_0.5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "thermo",
+  "output": "THERMOma_20_2_0.5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "thermo",
+  "output": "THERMOl_20_2_0.5",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "thermo",
+  "output": "THERMOs_20_2_0.5",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "todeg",
+  "output": "TODEG",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "torad",
+  "output": "TORAD",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tos_stdevall",
+  "output": "TOS_STDEVALL_LR",
+  "tested": 12,
+  "found": 12,
+  "ahead": 105,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tos_stdevall",
+  "output": "TOS_STDEVALL_L_1",
+  "tested": 12,
+  "found": 12,
+  "ahead": 105,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tos_stdevall",
+  "output": "TOS_STDEVALL_U_1",
+  "tested": 12,
+  "found": 12,
+  "ahead": 105,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tos_stdevall",
+  "output": "TOS_STDEVALL_L_2",
+  "tested": 12,
+  "found": 12,
+  "ahead": 105,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tos_stdevall",
+  "output": "TOS_STDEVALL_U_2",
+  "tested": 12,
+  "found": 12,
+  "ahead": 105,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tos_stdevall",
+  "output": "TOS_STDEVALL_L_3",
+  "tested": 12,
+  "found": 12,
+  "ahead": 105,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tos_stdevall",
+  "output": "TOS_STDEVALL_U_3",
+  "tested": 12,
+  "found": 12,
+  "ahead": 105,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "trima",
+  "output": "TRIMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "trix",
+  "output": "TRIX_30_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "trix",
+  "output": "TRIXs_30_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "trixh",
+  "output": "TRIX_18_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "trixh",
+  "output": "TRIXs_18_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "trixh",
+  "output": "TRIXh_18_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "true_range",
+  "output": "TRUERANGE_1",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "trunc",
+  "output": "TRUNC",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tsf",
+  "output": "TSF_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tsi",
+  "output": "TSI_13_25_13",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tsi",
+  "output": "TSIs_13_25_13",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "tsignals",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "TypeError: tsignals() missing 1 required positional argument: 'trend'"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ttm_trend",
+  "output": "TTM_TRND_6",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "typprice",
+  "output": "TYPPRICE",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "ui",
+  "output": "UI_14",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "uo",
+  "output": "UO_7_14_28",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "variance",
+  "output": "VAR_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vfi",
+  "output": "VFI_130",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vhf",
+  "output": "VHF_28",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vidya",
+  "output": "VIDYA_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vortex",
+  "output": "VTXP_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vortex",
+  "output": "VTXM_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vosc",
+  "output": "VOSC_14_28",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vp",
+  "output": "low_close",
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "ValueError: expected 260 positions, got 10"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vp",
+  "output": "mean_close",
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "ValueError: expected 260 positions, got 10"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vp",
+  "output": "high_close",
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "ValueError: expected 260 positions, got 10"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vp",
+  "output": "pos_volume",
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "ValueError: expected 260 positions, got 10"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vp",
+  "output": "neg_volume",
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "ValueError: expected 260 positions, got 10"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vp",
+  "output": "total_volume",
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "ValueError: expected 260 positions, got 10"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vwap",
+  "output": "VWAP_D",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vwma",
+  "output": "VWMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vwmacd",
+  "output": "VWMACD_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vwmacd",
+  "output": "VWMACDh_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "vwmacd",
+  "output": "VWMACDs_12_26_9",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "wad",
+  "output": "WAD",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "wcp",
+  "output": "WCP",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "willr",
+  "output": "WILLR_14",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "wma",
+  "output": "WMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "xsignals",
+  "output": null,
+  "tested": 0,
+  "found": 0,
+  "ahead": null,
+  "error": "TypeError: xsignals() missing 3 required positional arguments: 'signal', 'xa', and 'xb'"
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "zlma",
+  "output": "ZL_EMA_10",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "pandas-ta-classic",
+  "indicator": "zscore",
+  "output": "ZS_30",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volume_adi",
+  "output": "volume_adi",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volume_obv",
+  "output": "volume_obv",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volume_cmf",
+  "output": "volume_cmf",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volume_fi",
+  "output": "volume_fi",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volume_em",
+  "output": "volume_em",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volume_sma_em",
+  "output": "volume_sma_em",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volume_vpt",
+  "output": "volume_vpt",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volume_vwap",
+  "output": "volume_vwap",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volume_mfi",
+  "output": "volume_mfi",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volume_nvi",
+  "output": "volume_nvi",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_bbm",
+  "output": "volatility_bbm",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_bbh",
+  "output": "volatility_bbh",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_bbl",
+  "output": "volatility_bbl",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_bbw",
+  "output": "volatility_bbw",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_bbp",
+  "output": "volatility_bbp",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_bbhi",
+  "output": "volatility_bbhi",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_bbli",
+  "output": "volatility_bbli",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_kcc",
+  "output": "volatility_kcc",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_kch",
+  "output": "volatility_kch",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_kcl",
+  "output": "volatility_kcl",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_kcw",
+  "output": "volatility_kcw",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_kcp",
+  "output": "volatility_kcp",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_kchi",
+  "output": "volatility_kchi",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_kcli",
+  "output": "volatility_kcli",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_dcl",
+  "output": "volatility_dcl",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_dch",
+  "output": "volatility_dch",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_dcm",
+  "output": "volatility_dcm",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_dcw",
+  "output": "volatility_dcw",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_dcp",
+  "output": "volatility_dcp",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_atr",
+  "output": "volatility_atr",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "volatility_ui",
+  "output": "volatility_ui",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_macd",
+  "output": "trend_macd",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_macd_signal",
+  "output": "trend_macd_signal",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_macd_diff",
+  "output": "trend_macd_diff",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_sma_fast",
+  "output": "trend_sma_fast",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_sma_slow",
+  "output": "trend_sma_slow",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_ema_fast",
+  "output": "trend_ema_fast",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_ema_slow",
+  "output": "trend_ema_slow",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_vortex_ind_pos",
+  "output": "trend_vortex_ind_pos",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_vortex_ind_neg",
+  "output": "trend_vortex_ind_neg",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_vortex_ind_diff",
+  "output": "trend_vortex_ind_diff",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_trix",
+  "output": "trend_trix",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_mass_index",
+  "output": "trend_mass_index",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_dpo",
+  "output": "trend_dpo",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_kst",
+  "output": "trend_kst",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_kst_sig",
+  "output": "trend_kst_sig",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_kst_diff",
+  "output": "trend_kst_diff",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_ichimoku_conv",
+  "output": "trend_ichimoku_conv",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_ichimoku_base",
+  "output": "trend_ichimoku_base",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_ichimoku_a",
+  "output": "trend_ichimoku_a",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_ichimoku_b",
+  "output": "trend_ichimoku_b",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_stc",
+  "output": "trend_stc",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_adx",
+  "output": "trend_adx",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_adx_pos",
+  "output": "trend_adx_pos",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_adx_neg",
+  "output": "trend_adx_neg",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_cci",
+  "output": "trend_cci",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_visual_ichimoku_a",
+  "output": "trend_visual_ichimoku_a",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_visual_ichimoku_b",
+  "output": "trend_visual_ichimoku_b",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_aroon_up",
+  "output": "trend_aroon_up",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_aroon_down",
+  "output": "trend_aroon_down",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_aroon_ind",
+  "output": "trend_aroon_ind",
+  "tested": 10,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_psar_up",
+  "output": "trend_psar_up",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_psar_down",
+  "output": "trend_psar_down",
+  "tested": 11,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_psar_up_indicator",
+  "output": "trend_psar_up_indicator",
+  "tested": 10,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "trend_psar_down_indicator",
+  "output": "trend_psar_down_indicator",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_rsi",
+  "output": "momentum_rsi",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_stoch_rsi",
+  "output": "momentum_stoch_rsi",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_stoch_rsi_k",
+  "output": "momentum_stoch_rsi_k",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_stoch_rsi_d",
+  "output": "momentum_stoch_rsi_d",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_tsi",
+  "output": "momentum_tsi",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_uo",
+  "output": "momentum_uo",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_stoch",
+  "output": "momentum_stoch",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_stoch_signal",
+  "output": "momentum_stoch_signal",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_wr",
+  "output": "momentum_wr",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_ao",
+  "output": "momentum_ao",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_roc",
+  "output": "momentum_roc",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_ppo",
+  "output": "momentum_ppo",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_ppo_signal",
+  "output": "momentum_ppo_signal",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_ppo_hist",
+  "output": "momentum_ppo_hist",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_pvo",
+  "output": "momentum_pvo",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_pvo_signal",
+  "output": "momentum_pvo_signal",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_pvo_hist",
+  "output": "momentum_pvo_hist",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "momentum_kama",
+  "output": "momentum_kama",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "others_dr",
+  "output": "others_dr",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "others_dlr",
+  "output": "others_dlr",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ },
+ {
+  "library": "ta",
+  "indicator": "others_cr",
+  "output": "others_cr",
+  "tested": 12,
+  "found": 0,
+  "ahead": null,
+  "error": null
+ }
+]
