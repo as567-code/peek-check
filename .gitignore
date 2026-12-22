@@ -1,0 +1,9 @@
+HANDOFF.md
+RESEARCH.md
+node_modules
+.venv
+.claude
+.DS_Store
+data-raw
+__pycache__
+.pytest_cache
